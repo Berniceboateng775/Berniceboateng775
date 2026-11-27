@@ -9,7 +9,7 @@
 - Learning **model deployment, scaling APIs, and ML infrastructure**
 - Exploring **LLMs, NLP, and intelligent systems**
 
-Projects I'm currently focused on:
+Projects I'm currently working on:
 
 - 🔗 Limerence – https://github.com/Berniceboateng775/Limerence 
 - Shiftari - https://staging.shiftari.site/
