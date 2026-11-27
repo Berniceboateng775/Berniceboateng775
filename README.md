@@ -12,7 +12,7 @@
 Projects I'm currently working on:
 
 - 🔗 Limerence – https://github.com/Berniceboateng775/Limerence 
-- Shiftari - https://staging.shiftari.site/
+- Shiftari(home care management system for canadians) - https://staging.shiftari.site/
 - Bitmomo
 
 ---
