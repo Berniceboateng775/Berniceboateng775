@@ -11,7 +11,9 @@
 
 Projects I'm currently focused on:
 
-- 🔗 Limerence – https://github.com/Berniceboateng775/Limerence  
+- 🔗 Limerence – https://github.com/Berniceboateng775/Limerence 
+- Shiftari - https://staging.shiftari.site/
+- Bitmomo
 
 ---
 
