@@ -13,7 +13,7 @@ Projects I'm currently working on:
 
 - 🔗 Limerence – https://github.com/Berniceboateng775/Limerence 
 - Shiftari - https://staging.shiftari.site/
-- Bitmomo
+- Bitmomo - https://bitmomo.app/
 
 ---
 
